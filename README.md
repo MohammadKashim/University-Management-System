@@ -107,6 +107,7 @@
 
 ```bash
     git clone https://github.com/MohammadKashim/University-Management-System.git
+    cd University-Management-System
 
 ```
 
